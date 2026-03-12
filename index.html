@@ -2,66 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio</title>
+<title>Number Guess Game</title>
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Jaweriya Mahin</h1>
-    <p>Aspiring IT Developer</p>
-</header>
+<div class="game-container">
+<h1>🎮 Number Guessing Game</h1>
+<p>Guess a number between 1 and 100</p>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+<input type="number" id="guessInput" placeholder="Enter number">
+<button onclick="checkGuess()">Guess</button>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>I am a B.Sc Microbiology student interested in becoming an IT developer. I enjoy learning programming, Linux, Git, and web development.</p>
-</section>
+<p id="message"></p>
+<p>Attempts: <span id="attempts">0</span></p>
 
-<section id="skills">
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Linux</li>
-        <li>Git & GitHub</li>
-    </ul>
-</section>
-
-<section id="projects">
-    <h2>Projects</h2>
-
-    <div class="project">
-        <h3>Portfolio Website</h3>
-        <p>Personal website to showcase my skills and projects.</p>
-    </div>
-
-    <div class="project">
-        <h3>Hello World Webpage</h3>
-        <p>A simple webpage created using HTML and CSS.</p>
-    </div>
-
-</section>
-
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email: your@email.com</p>
-</section>
-
-<footer>
-    <p>© 2026 Jaweriya Mahin</p>
-</footer>
+<button onclick="restartGame()">Restart Game</button>
+</div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
